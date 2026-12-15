@@ -18,7 +18,7 @@ Here are some of my certificates and achievements:
 | **Certificate Name 1** | ML+App | [📄 View PDF file](Iccubea_certificate.pdf) <br> [🔗 Publication link](https://ieeexplore.ieee.org/document/11701960) <br> [🔗 Research collection link](https://drive.google.com/drive/folders/1qowGX0zw9yxfhtDT133xSzWxsxU0Ju8S) <br> [💻 GitHub Repository](https://github.com/Gegee-notavailable/catch_leopards_expo) |
 | **Certificate Name 2** | circuit | [📄 View PDF file](EEC.pdf) |
 | **fake news** | NLP | [💻 GitHub Repository](https://github.com/Gegee-notavailable/thai-fake-news-detection-TFSVM.git) |
-| **Certificate Name 3** | .... | [📄 View PDF file](Advanced_coding.pdf) |
+| **Certificate Name 3** | .... | [💻 GitHub Repository]([Advanced_coding.pdf](https://github.com/Gegee-notavailable/EV_Monitoring_System.git)) |
 | **Certificate Name 4** | .... | [📄 View PDF file](MOScer_3625.pdf) |
 
 </details>
